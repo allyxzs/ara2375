@@ -14,7 +14,9 @@ Escute moradores e observe acesso a serviços sem estereótipos.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2375/actions).
 
